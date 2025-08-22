@@ -1,1 +1,3 @@
-setting: feature-a change
+setting: feature-a change # feature-a change retained
+setting: feature-b change # feature-b change retained
+
